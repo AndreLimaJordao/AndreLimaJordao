@@ -38,7 +38,7 @@
       srcset="https://github-stats-extended.vercel.app/api/top-langs?username=AndreLimaJordao&layout=compact&langs_count=6&theme=catppuccin_mocha"
       media="(prefers-color-scheme: dark)"
     />
-    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api?username=anuraghazra&theme=light_github" />
+    <img height="150" align="center" src="https://github-stats-extended.vercel.app/api?username=anuraghazra&theme=light_github" />
   </picture>
 </a>
 <a href="https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&layout=compact&langs_count=8&card_width=320">
@@ -47,7 +47,7 @@
       srcset="https://github-stats-extended.vercel.app/api?username=AndreLimaJordao&rank_icon=github&show_icons=true&include_all_commits=true&theme=catppuccin_mocha"
       media="(prefers-color-scheme: dark)"
     />
-    <img height="200" align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&layout=compact&langs_count=8&card_width=320&theme=light_github" />
+    <img height="150" align="center" src="https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&layout=compact&langs_count=8&card_width=320&theme=light_github" />
   </picture>
 </a>
 </div>
